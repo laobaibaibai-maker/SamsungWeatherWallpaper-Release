@@ -1,5 +1,7 @@
 <div align="center">
 
+**简体中文** · [English](README_EN.md)
+
 # 三星天气壁纸
 
 **把三星天气主页的那套动态场景，搬到自己的桌面和锁屏。**
@@ -11,9 +13,15 @@
 [![APK](https://img.shields.io/badge/APK-17.6%20MB-lightgrey?style=flat-square)](#安装)
 [![Root](https://img.shields.io/badge/root-不需要-success?style=flat-square)](#安装)
 
-<img src="docs/screenshots/1.jpg" width="29%" alt="实际画面" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/screenshots/2.jpg" width="29%" alt="实时天气" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/screenshots/3.jpg" width="29%" alt="任意场景" />
+<img src="docs/screenshots/1.jpg" width="32%" alt="实际画面" />
 
-<sub>实际画面 · 实时天气 · 任意场景</sub>
+<sub>实际画面</sub>
+
+<br />
+
+<img src="docs/screenshots/2.jpg" width="29%" alt="实时天气" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/screenshots/3.jpg" width="29%" alt="任意场景" />
+
+<sub>实时天气 · 任意场景</sub>
 
 </div>
 
