@@ -11,23 +11,15 @@
 [![APK](https://img.shields.io/badge/APK-17.6%20MB-lightgrey?style=flat-square)](#安装)
 [![Root](https://img.shields.io/badge/root-不需要-success?style=flat-square)](#安装)
 
-<img src="docs/screenshots/1.jpg" width="30%" alt="实际画面" />&nbsp;
-<img src="docs/screenshots/2.jpg" width="30%" alt="实时天气" />&nbsp;
-<img src="docs/screenshots/3.jpg" width="30%" alt="任意场景" />
+<img src="docs/screenshots/1.jpg" width="29%" alt="实际画面" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/screenshots/2.jpg" width="29%" alt="实时天气" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/screenshots/3.jpg" width="29%" alt="任意场景" />
 
 <sub>实际画面 · 实时天气 · 任意场景</sub>
 
 </div>
 
----
-
-29 种天气 × 4 个时段 × 3 档温度，全部用 One UI 8.5 三星天气壁纸的原始素材实时重绘 —— 云在飘、雨在下、雷电会闪、雾会漫过草地、日月星按真实天文时间走。**人物是逐帧视频，不是贴图。**
+云在飘、雨在下、雷电会闪、雾会漫过草地、日月星按真实天文时间走 —— 全部用 One UI 8.5 三星天气壁纸的原始素材实时重绘，**人物是逐帧视频，不是贴图**。
 
 跟随定位时，天气、日出日落、人物衣着都跟着真实数据变；也可以不联网，自己在 29 种天气里挑一个喜欢的固定住。
-
-| **29** 种天气 | **4** 个时段 | **7** 套主题色 | **3** 档帧率 |
-| :--: | :--: | :--: | :--: |
-| 晴到飓风，随手可切 | 日出日落按真实天文 | 另有自定义色相条 | 60 / 30 / 省电 20 |
 
 ---
 
@@ -65,9 +57,9 @@
 
 ### 壁纸帧率三档
 
-- **60 帧**：雨丝和人物走动最顺，持续重绘整屏 shader，费电
-- **30 帧**：和三星主页一个观感，默认
-- **省电 20 帧**：云和雾几乎看不出差别，适合常年挂着
+- **60 帧** —— 雨丝和人物走动最顺，持续重绘整屏 shader，费电
+- **30 帧** —— 和三星主页一个观感，默认
+- **省电 20 帧** —— 云和雾几乎看不出差别，适合常年挂着
 
 ### 降雨提醒
 
@@ -81,29 +73,30 @@
 
 ### 其它
 
-- **长按图标** — 任意场景 / 设置 / 立即同步，三个快捷方式
-- **应用内检查更新** — 下载后直接拉起安装
-- **中英双语** — 跟随系统语言，含港台回退
-- **纯本地** — 不联网也能跑，除天气和资源更新
+- **长按图标** —— 任意场景 / 设置 / 立即同步，三个快捷方式
+- **应用内检查更新** —— 下载后直接拉起安装
+- **中英双语** —— 跟随系统语言，含港台回退
+- **纯本地** —— 不联网也能跑，除天气和资源更新
 
-<p align="center">
-  <img src="docs/screenshots/4.jpg" width="30%" alt="设置" />&nbsp;
-  <img src="docs/screenshots/5.jpg" width="30%" alt="关于" />
-  <br />
-  <sub>设置 · 关于</sub>
-</p>
+<div align="center">
+<img src="docs/screenshots/4.jpg" width="29%" alt="设置" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/screenshots/5.jpg" width="29%" alt="关于" />
+
+<sub>设置 · 关于</sub>
+</div>
 
 ---
 
 ## 安装
 
-**[→ 下载最新版](https://github.com/laobaibaibai-maker/SamsungWeatherWallpaper-Release/releases/latest)**，装 `SamsungWeatherWallpaper.apk` 就行。
+**[→ 下载最新版](https://github.com/laobaibaibai-maker/SamsungWeatherWallpaper-Release/releases/latest)**　装 `SamsungWeatherWallpaper.apk` 就行。
 
-- **不需要 root**，也不是 Magisk / LSPosed 模块，就是个普通 App
-- 需要 **Android 13 及以上**（AGSL 着色器是这个版本才有的）
-- 首次打开建议给定位权限，不给就只能手选场景
+- **不需要 root** —— 不是 Magisk / LSPosed 模块，就是个普通 App
+- **Android 13 及以上** —— AGSL 着色器是这个版本才有的
+- **建议给定位权限** —— 不给就只能手选场景
 
-安装后：桌面长按 → 壁纸和样式 → 动态壁纸 → 三星天气壁纸。
+装完在桌面长按：壁纸和样式 → 动态壁纸 → 三星天气壁纸。
+
+---
 
 ## 说明
 
@@ -125,7 +118,7 @@
 
 **版本记录**
 
-- `1.0.6` — 新增三星天气资源在线更新；全量中英双语（设置页、天气名、主题色名全部跟随系统语言）
+- `1.0.6` —— 新增三星天气资源在线更新；全量中英双语（设置页、天气名、主题色名全部跟随系统语言）
 
 ---
 
